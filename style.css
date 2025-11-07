@@ -1,0 +1,321 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+body, html{
+    overflow-x: hidden;
+}
+
+/* navbar */
+.navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 20px;
+    color: whitesmoke;
+}
+
+.navbar h1 span{
+    color: #fc036b;
+}
+
+ul{
+    list-style: none;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li{
+    margin: 0 30px;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+.nav-links li:hover{
+    color: #fc036b;
+}
+
+/* header */
+header{
+    width: 100vw;
+    height: 100vh;
+    background: url(img/header-bg.png);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-con{
+    color: whitesmoke;
+    text-align: center;
+}
+
+.header-con h2{
+    font-size: 4vmin;
+}
+
+.line{
+    width: 150px;
+    text-align: center;
+    height: 4px;
+    background: #fc036b;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.header-con h1{
+    font-size: 7vmin;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+button{
+    padding: 8px 15px;
+    border-radius: 30px;
+    background: #fc036b;
+    cursor: pointer;
+    color: whitesmoke;
+    transition: all .5s ease;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: lighter;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 2px 2px 5px black;
+    background-color: whitesmoke;
+    color: #fc036b;
+}
+
+a{
+    text-decoration: none;
+}
+
+.menu-btn{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 30px;
+    cursor: pointer;
+    display: none;
+}
+
+/* Events */
+section{
+    width: 80%;
+    margin: 80px auto;
+    
+}
+
+.title{
+    text-align: center;
+    font-size: 4vmin;
+    color: #49497e;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.row .col{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.row .col img{
+    width: 80%;
+    transition: all 0.5s ease;
+}
+
+.row .col img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.events .row{
+    margin-top: 50px;
+}
+
+h4{
+    font-size: 3vmin;
+    color: #49497e;
+    margin: 20px auto;
+}
+
+p{
+    color: #7c7c7c;
+    padding: 0px 40px;
+}
+
+.events button{
+    margin-top: 30px;
+}
+
+/* Explore */
+.explore{
+    width: 100%;
+    height: 100vh;
+    background: url(img/bg2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.explore-con{
+    width: 60%;
+    padding: 50px;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.explore-con h1{
+    font-size: 7vmin;
+}
+
+.explore-con .line{
+    margin-bottom: 50px;
+}
+
+.explore-con p{
+    color: rgba(221,221,221);
+}
+
+.explore-con button{
+    margin-top: 40px;
+}
+
+/* Tours */
+.content-col{
+    width: 40%;
+}
+
+.content-col h1{
+    font-size: 7vmin;
+    color: #484872;
+}
+
+.content-col .line{
+    margin-left: -1px;
+}
+.content-col p{
+    padding: 0;
+    margin: 30px auto;
+}
+
+.content-col{
+    margin-left: -100px;
+}
+
+.img-col{
+    width: 60%;;
+}
+
+.tours .gallery{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    align-items: center;
+}
+
+.gallery img{
+    max-width: 250px;
+    margin: 10px;
+    transition: all .5s ease;
+}
+
+.gallery img:hover{
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    transform: scale(1.02);
+}
+
+.footer{
+    width: 100%;
+    min-height: 100px;
+    padding: 20px;
+    margin: 0;
+    background-color: #49497e;
+    text-align: center;
+}
+
+.footer p{
+    color: whitesmoke;
+    margin: 20px auto;
+    padding: 20px auto;
+}
+
+/* Moblie device */
+@media only screen and (max-width: 850px){
+    .navbar{
+        padding: 0;
+    }
+    .menu-btn{
+        display: block;
+    }
+    .logo{
+        position: absolute;
+        top: 30px;
+        left: 30px;
+    }
+    .nav-links{
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+        justify-content: center;
+        backdrop-filter: blur(32px);
+        margin-top: -900px;
+        transition: all 0.5s ease;
+    }
+    .nav-links.active{
+        margin-top: 0px;
+    }
+    .nav-links li{
+        margin: 30px auto;
+    }
+    /* Events */
+    .row{
+        flex-direction: column;
+    }
+    .row .col{
+        margin: 20px auto;
+    }
+    .col img{
+        max-width: 90%;
+    }
+    /* explore */
+    .explore-con{
+        width: 100%;
+    }
+    .tours .content-col, .img-col{
+        width: 100%;
+    }
+    .gallery{
+        justify-content: center;
+        align-items: center;
+    } 
+    .gallery img{
+        width: 90%;
+    }
+    .footer{
+        padding: 10px;
+    }
+}
